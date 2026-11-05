@@ -1,0 +1,1 @@
+select * from chemlake_uc.chemlake_curated_environment.kpi_summary

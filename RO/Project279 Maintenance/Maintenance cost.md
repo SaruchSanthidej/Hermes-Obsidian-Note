@@ -1,0 +1,1 @@
+select * from chemext_fabrics_rmtlakesql.dbo.ms_kpi_mtcost

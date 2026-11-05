@@ -1,0 +1,1 @@
+select * from chemlake_uc.chemlake_curated_planning.daily_feed_consumption

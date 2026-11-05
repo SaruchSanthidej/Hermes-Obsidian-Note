@@ -1,0 +1,1 @@
+select * from chemext_chemrydbwh01_k2_chemworkflow01.dbo.vmtiartrnfordw

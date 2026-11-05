@@ -1,0 +1,2 @@
+
+select * from chemlake_uc.chemlake_curated_exceliber.chemedp_000_vc_target

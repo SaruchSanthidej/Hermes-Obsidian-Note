@@ -1,0 +1,3 @@
+select a.* except (a.InventoryNumber),
+COALESCE(NULLIF(e.InventoryNumber, ''), a.InventoryNumber) AS AssetName,
+eq.New_SAP_Equipment_Tag, eq.Critical_EQ_Group from chemext_fabrics_chemlakedb.dbo.asset_list a left join chemext_fabrics_chemlakedb.dbo.asset_name_master e on a.CompanyCode = e.CompanyCode and a.AssetClass = e.AssetClass and a.AssetNumber = e.AssetNumber and a.AssetSubNumber = e.AssetSubNumber left join chemext_fabrics_chemlakedb.dbo.equipment_tag_master eq on a.CompanyCode = eq.CompanyCode and a.AssetClass = eq.AssetClass and a.AssetNumber = eq.AssetNumber and a.AssetSubNumber = eq.AssetSubNumber

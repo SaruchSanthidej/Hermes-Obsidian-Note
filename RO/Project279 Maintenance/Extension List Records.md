@@ -1,0 +1,23 @@
+select A.*, CASE UPPER(TRIM(Con.MOUsrStatus))
+        WHEN 'INIT' THEN 'Initiated'
+        WHEN 'WCRQ' THEN 'Waiting Clarification of Request'
+        WHEN 'WAPR' THEN 'Waiting Approval'
+        WHEN 'RRJT' THEN 'Request Rejected'
+        WHEN 'RJCT' THEN 'Rejected'
+        WHEN 'PLAN' THEN 'Planned'
+        WHEN 'RSCH' THEN 'Rescheduled'
+        WHEN 'REDY' THEN 'Ready to Execute'
+        WHEN 'WMAT' THEN 'Waiting Material'
+        WHEN 'WTPR' THEN 'Waiting Purchase Requisition'
+        WHEN 'WTPO' THEN 'Waiting Purchase Order'
+        WHEN 'WMAN' THEN 'Waiting Manpower'
+        WHEN 'WPSD' THEN 'Waiting Planned Shutdown'
+        WHEN 'WRCN' THEN 'Waiting Receipt Confirmation'
+        WHEN 'WPCN' THEN 'Waiting PO Confirmation'
+        WHEN 'INPR' THEN 'In Progress'
+        WHEN 'WAQC' THEN 'Waiting Quality Check'
+        WHEN 'WACD' THEN 'Waiting Actual Completion Date'
+        WHEN 'RCLS' THEN 'Ready to Close'
+        ELSE 'Unknown / Unmapped (' || COALESCE(Con.MOUsrStatus, 'NULL') || ')'
+    END AS MOUsrStatusName
+from chemext_fabrics_rmtlakesql.dbo.f_allextension A left join chemext_fabrics_rmtlakesql.bi_pm.vmoconclusion Con on A.MONo = Con.MONO

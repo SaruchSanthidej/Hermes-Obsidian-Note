@@ -1,0 +1,1 @@
+select * from chemext_fabrics_chemlakedb.dbo.roc_ls_list_summaryloss

@@ -1,0 +1,1 @@
+select b.*,vmatspec.MaxQty,vmatspec.SafetyStockQty,vmatspec.LeadTime,vmatspec.IsInsurance from chemext_fabrics_rmtlakesql.bi_pm.vstockbalance b left join chemext_fabrics_rmtlakesql.bi_pm.vmatspec on b.MatNo = vmatspec.MatNo

@@ -1,0 +1,451 @@
+{
+  "main": {
+    "id": "897729a8c6763c02",
+    "type": "split",
+    "children": [
+      {
+        "id": "78a94cf6988456a2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a42efeb8d0cb36a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "create a link.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "create a link"
+            }
+          },
+          {
+            "id": "c74b9217d670941e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Slow and Non-movement parts.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Slow and Non-movement parts"
+            }
+          },
+          {
+            "id": "26550375d4c5ba7d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Slow and Non-movement parts.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Slow and Non-movement parts"
+            }
+          },
+          {
+            "id": "563e662955fefda6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Movement Transactions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Movement Transactions"
+            }
+          },
+          {
+            "id": "eb1c091138796d6e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Asset_List.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Asset_List"
+            }
+          },
+          {
+            "id": "07548cff85aff4fc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Movement Transactions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Movement Transactions"
+            }
+          },
+          {
+            "id": "26e302c98d2cc328",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Investigate abnormality report.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Investigate abnormality report"
+            }
+          },
+          {
+            "id": "a90fe1c34ea96266",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Stock Balance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Stock Balance"
+            }
+          },
+          {
+            "id": "8bc1a43c810abbd5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project279 Maintenance/Maintenance cost.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Maintenance cost"
+            }
+          },
+          {
+            "id": "2c9bf0c310d3bd42",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project307 ROC Feed & Production_PLN_Daily/ROC Daily Feed & Production Balance Query.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ROC Daily Feed & Production Balance Query"
+            }
+          },
+          {
+            "id": "2723da77ceacb67e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "41bb321f445498ea",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 1"
+            }
+          },
+          {
+            "id": "f8eeb8b0508de5d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 2"
+            }
+          },
+          {
+            "id": "f3f70c2b394b0087",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Visibility project list.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Visibility project list"
+            }
+          },
+          {
+            "id": "821ff0f0f830b884",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Project407 ROC Lab QA – Feed Inspection & Product Export Monitoring/roc_qa_feed_inspection.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "roc_qa_feed_inspection"
+            }
+          },
+          {
+            "id": "448cd1b5bcc642d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "RO/Visibility project list.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Visibility project list"
+            }
+          }
+        ],
+        "currentTab": 15
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "334ae5800cc10f40",
+    "type": "split",
+    "children": [
+      {
+        "id": "a620327f2522466f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c545fc1e113a0dc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "afab6871be3fc2b0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:poet",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4dd32f7f227e04ce",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "cdaa846863bfe918",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "540d33ff7471dc97",
+    "type": "split",
+    "children": [
+      {
+        "id": "91f2c571a981cc45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "55ddaca2afd8a434",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "RO/Visibility project list.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "10136d9404810436",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "RO/Visibility project list.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "b0877c811d88e605",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dd9d0d786b6d7968",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c2b1edf60cd6b710",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "RO/Visibility project list.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "448cd1b5bcc642d8",
+  "lastOpenFiles": [
+    "RO/Project279 Maintenance/EPR Event query.md",
+    "RO/Project279 Maintenance/EPR Activity Log query.md",
+    "RO/Project279 Maintenance/corrective action query.md",
+    "RO/Project279 Maintenance/Asset_List.md",
+    "RO/Project279 Maintenance/Equipment_life_cycle.md",
+    "Obsidian_AI_Fun.md",
+    "IDEA.md",
+    "RO/Visibility project list.md",
+    "RO/Project351 ROC_Loss_Scanner/roc_loss_scanner.md",
+    "RO/Project313 TPE loss scanner/invisible_loss.md",
+    "RO/Project 351 ROC_Loss_Scanner/Untitled 2.md",
+    "RO/Project 351 ROC_Loss_Scanner/Untitled 1.md",
+    "RO/Project348 ROC Environment/Environement_KPI.md",
+    "RO/Project348 ROC Environment/Untitled 3.md",
+    "RO/Project348 ROC Environment/Untitled 2.md",
+    "RO/Project348 ROC Environment/Untitled 1.md",
+    "RO/Untitled 4",
+    "RO/Untitled 3",
+    "RO/Project313 TPE loss scanner",
+    "RO/Project351 ROC_Loss_Scanner",
+    "RO/Project348 ROC Environment",
+    "RO/Project388 Daily_Production_KPI/daily_kpi_dashboard.md",
+    "RO/Project388 Daily_Production_KPI/daily_KPI_dashboard_incidents.md",
+    "RO/Project388 Daily_Production_KPI/daily_KPI_dashboard_abnormality.md",
+    "RO/Project407 ROC Lab QA – Feed Inspection & Product Export Monitoring/roc_qa_feed_inspection.md",
+    "Untitled.md",
+    "RO/Project407 ROC Lab QA – Feed Inspection & Product Export Monitoring",
+    "RO/Project341 ROC Production QA/Daily_roc_production_qa.md",
+    "RO/Project341 ROC Production QA/CPK_Monthly.md",
+    "RO/Project330 ROC Conversion Cost_Daily_PITag/ROC Production daily vc monitoring.md",
+    "RO/Project330 ROC Conversion Cost_Daily_PITag/Predictive_VC.md",
+    "RO/Project330 ROC Conversion Cost_Daily_PITag/vc_target.md",
+    "RO/Project341 ROC Production QA",
+    "RO/Project388 Daily_Production_KPI",
+    "RO/Project330 ROC Conversion Cost_Daily_PITag",
+    "Untitled"
+  ]
+}

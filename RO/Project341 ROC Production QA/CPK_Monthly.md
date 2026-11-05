@@ -1,0 +1,1 @@
+select * from chemlake_uc.chemlake_raw_qa.cpk_monthly order by `Month` desc

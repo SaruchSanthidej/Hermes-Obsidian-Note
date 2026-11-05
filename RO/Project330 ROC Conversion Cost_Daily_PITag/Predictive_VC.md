@@ -1,0 +1,2 @@
+
+select * from chemext_chemdev_jsa_ai_vc_simulator.dbo.log_predictions

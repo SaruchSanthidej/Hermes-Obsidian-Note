@@ -1,0 +1,1 @@
+select * from chemext_tpeficenterdb.dbo.v_snapshot_iloss_value

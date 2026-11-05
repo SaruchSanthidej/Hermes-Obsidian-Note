@@ -1,0 +1,2 @@
+
+select * from chemlake_uc.chemlake_raw_roc_production.daily_kpi_dashboard

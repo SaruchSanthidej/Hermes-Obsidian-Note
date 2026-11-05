@@ -1,0 +1,1 @@
+select * from chemext_fabrics_chemlakedb.dbo.equipment_life_cycle where METHOD_UTM = 1
