@@ -223,12 +223,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RO/Visibility project list.md",
+                "file": "Untitled 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Visibility project list"
+              "title": "Untitled 4"
             }
           }
         ],
@@ -411,14 +411,18 @@
   },
   "active": "448cd1b5bcc642d8",
   "lastOpenFiles": [
+    "IDEA.md",
+    "create a link.md",
+    "ADF_ROC_Conversion_Issue.md",
+    "Obsidian_AI_Fun.md",
+    "Untitled 5.md",
+    "Untitled.canvas",
+    "RO/Visibility project list.md",
     "RO/Project279 Maintenance/EPR Event query.md",
     "RO/Project279 Maintenance/EPR Activity Log query.md",
     "RO/Project279 Maintenance/corrective action query.md",
     "RO/Project279 Maintenance/Asset_List.md",
     "RO/Project279 Maintenance/Equipment_life_cycle.md",
-    "Obsidian_AI_Fun.md",
-    "IDEA.md",
-    "RO/Visibility project list.md",
     "RO/Project351 ROC_Loss_Scanner/roc_loss_scanner.md",
     "RO/Project313 TPE loss scanner/invisible_loss.md",
     "RO/Project 351 ROC_Loss_Scanner/Untitled 2.md",
@@ -440,9 +444,6 @@
     "RO/Project407 ROC Lab QA – Feed Inspection & Product Export Monitoring",
     "RO/Project341 ROC Production QA/Daily_roc_production_qa.md",
     "RO/Project341 ROC Production QA/CPK_Monthly.md",
-    "RO/Project330 ROC Conversion Cost_Daily_PITag/ROC Production daily vc monitoring.md",
-    "RO/Project330 ROC Conversion Cost_Daily_PITag/Predictive_VC.md",
-    "RO/Project330 ROC Conversion Cost_Daily_PITag/vc_target.md",
     "RO/Project341 ROC Production QA",
     "RO/Project388 Daily_Production_KPI",
     "RO/Project330 ROC Conversion Cost_Daily_PITag",
